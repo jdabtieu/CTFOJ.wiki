@@ -4,6 +4,7 @@ This error is caused when your email server refuses to log in, whether if it's b
 1. Make sure your email and password settings.py are correct.
 2. Turn on less secure access in the Google Account you are sending emails from.
 3. While signed into Gmail, go to the following link https://accounts.google.com/DisplayUnlockCaptcha and then trigger sending an email again.
+4. Google will sometimes turn off less secure access automatically if you haven't send emails in a while. If this error appears out of nowhere, check the settings.
 
 ### ModuleNotFoundError: No module named 'settings'
 This error is caused if settings.py doesn't exist.
@@ -12,7 +13,7 @@ This error is caused if settings.py doesn't exist.
 2. Edit the email credentials as stated in the file.
 
 ### FileNotFoundError: [Errno 2] No such file or directory: 'secret_key.txt'
-This error is caused if the secret_key.txt file is missing. This should be generated each time daily-tasks.py is run.
+This error is caused if the secret_key.txt file is missing. This should be generated each time daily_tasks.py is run.
 
 1. Run daily-tasks.py (`$ python3 daily-tasks.py`).
 2. If that doesn't work, make sure daily-tasks.py is being executed in the correct directory and run it again.
