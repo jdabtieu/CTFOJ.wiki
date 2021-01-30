@@ -4,7 +4,7 @@ This error is caused when your email server refuses to log in, whether if it's b
 1. Make sure your email and password settings.py are correct.
 2. Turn on less secure access in the Google Account you are sending emails from.
 3. While signed into Gmail, go to the following link https://accounts.google.com/DisplayUnlockCaptcha and then trigger sending an email again.
-4. Google will sometimes turn off less secure access automatically if you haven't send emails in a while. If this error appears out of nowhere, check the settings.
+4. Google will sometimes turn off less secure access automatically if you haven't sent emails in a while. If this error appears out of nowhere, check the settings.
 
 ### ModuleNotFoundError: No module named 'settings'
 This error is caused if settings.py doesn't exist.
