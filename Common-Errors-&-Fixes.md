@@ -15,5 +15,5 @@ This error is caused if settings.py doesn't exist.
 ### FileNotFoundError: [Errno 2] No such file or directory: 'secret_key.txt'
 This error is caused if the secret_key.txt file is missing. This should be generated each time daily_tasks.py is run.
 
-1. Run daily-tasks.py (`$ python3 daily-tasks.py`).
+1. Run daily-tasks.py (`$ python3 daily_tasks.py`).
 2. If that doesn't work, make sure daily-tasks.py is being executed in the correct directory and run it again.
