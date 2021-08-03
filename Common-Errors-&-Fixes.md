@@ -17,3 +17,14 @@ This error is caused if the secret_key.txt file is missing. This should be gener
 
 1. Run daily-tasks.py (`$ python3 daily_tasks.py`).
 2. If that doesn't work, make sure daily-tasks.py is being executed in the correct directory and run it again.
+
+### DeprecationWarning (involving 'safe_str_cmp')
+This error is caused by Flask-WTF using a deprecated Werkzeug function. It should be fixed in a future release of Flask-WTF, but in the meantime, you can run
+```
+python3 -W ignore::DeprecationWarning application.py
+```
+instead of
+```
+python3 application.py
+```
+(use `python` instead of `python3` on Windows).
