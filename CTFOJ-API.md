@@ -123,4 +123,4 @@ This endpoint is used to get the contents of the homepage, if it is enabled. If 
 
 # Undocumented API
 These API endpoints are used internally, and should not be used.
-- `GET` /api/getkey
+- `POST` /api/getkey
