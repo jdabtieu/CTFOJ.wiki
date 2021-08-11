@@ -31,4 +31,7 @@ Submissions to the problem will be stored in the submissions table, with problem
 # SQL Structure
 \#\# TODO
 
-![SQL Structure](https://cdn.discordapp.com/attachments/359503958601105418/851870951335657532/sql.png)
+![SQL Structure](https://cdn.discordapp.com/attachments/359503958601105418/875081547743641690/unknown.png)
+
+# File Structure
+\#\# TODO
