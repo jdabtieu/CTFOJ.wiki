@@ -1,5 +1,5 @@
 # Welcome
-This page describes CTFOJ's API and how to use it. All endpoints labelled with ![Login required](https://img.shields.io/badge/login-required-green) signify that they need to be authenticated.
+This page describes CTFOJ's API and how to use it. All endpoints labelled with ![Login required](https://img.shields.io/badge/login-required-green) signify that they need to be authenticated, either by a session cookie or an API key.
 
 To get started, generate an API key on the settings page.
 
@@ -11,25 +11,36 @@ All `GET` requests that require authentication should pass the api key as a quer
 
 All `POST` requests that require authentication should pass the api key as part of the post data.
 
-# Sample usage
-All API endpoints will return a JSON object with `"status": "success"` along with the requested data if it succeeds. If it fails, the status will be "fail", and a "message" key will be present indicating the reason of the failure.
+# Responses
+If the responses succeeds, the API endpoint will respond with a JSON string like the following:
+```json
+{"status": "success", "data": {the data that was requested}}
+```
 
+If it fails, the API endpoint will respond with a JSON string like the following:
+```json
+{"status": "fail", "message": "brief reason why it failed"}
+```
+
+## Sample Responses
 Request (curl):
 ```
 curl 'http://localhost:5000/api/problem?id=helloworld&key=00000000-0000-0000-0000-000000000000'
 ```
 Response:
 ```json
-{"description": "Here is a sample Hello World problem. It can include [links](https://www.youtube.com/watch?v=dQw4w9WgXcQ) because it uses Markdown!\n\nThe flag for this problem is: `CTF{welcome_to_ctf_club}`", "hints": "", "editorial": "", "status": "success"}
+{"status": "success", "data": {"description": "Here is a sample Hello World problem. It can include [links](https://www.youtube.com/watch?v=dQw4w9WgXcQ) because it uses Markdown!\n\nThe flag for this problem is: `CTF{welcome_to_ctf_club}`", "hints": "", "editorial": ""}}
 ```
 
 Response (pretty):
 ```json
 {
-    "description": "Here is a sample Hello World problem. It can include [links](https://www.youtube.com/watch?v=dQw4w9WgXcQ) because it uses Markdown!\n\nThe flag for this problem is: `CTF{welcome_to_ctf_club}`",
-    "hints": "",
-    "editorial": "",
-    "status": "success"
+    "status": "success",
+    "data": {
+        "description": "Here is a sample Hello World problem. It can include [links](https://www.youtube.com/watch?v=dQw4w9WgXcQ) because it uses Markdown!\n\nThe flag for this problem is: `CTF{welcome_to_ctf_club}`",
+        "hints": "",
+        "editorial": ""
+    }
 }
 ```
 
@@ -52,10 +63,12 @@ curl 'http://localhost:5000/api/problem?id=helloworld&key=00000000-0000-0000-000
 
 ```json
 {
-    "description": "Here is a sample Hello World problem. It can include [links](https://www.youtube.com/watch?v=dQw4w9WgXcQ) because it uses Markdown!\n\nThe flag for this problem is: `CTF{welcome_to_ctf_club}`",
-    "hints": "",
-    "editorial": "",
-    "status": "success"
+    "status": "success",
+    "data": {
+        "description": "A sample practice problem",
+        "hints": "",
+        "editorial": ""
+    }
 }
 ```
 </details>
@@ -88,9 +101,11 @@ curl 'http://localhost:5000/api/contest/problem?cid=contest_id&pid=problem_id&ke
 
 ```json
 {
-    "description": "Here is a sample Hello World problem. It can include [links](https://www.youtube.com/watch?v=dQw4w9WgXcQ) because it uses Markdown!\n\nThe flag for this problem is: `CTF{welcome_to_ctf_club}`",
-    "hints": "A hint.",
-    "status": "success"
+    "status": "success",
+    "data": {
+        "description": "A sample contest problem",
+        "hints": "Unfortunately for you, this hint doesn't help"
+    }
 }
 ```
 </details>
@@ -122,9 +137,11 @@ curl 'http://localhost:5000/api/contests?id=contest1,contest2,nonexistent&key=00
 
 ```json
 {
-    "contest1": "The description for contest1",
-    "contest2": "The description for contest2",
-    "status": "success"
+    "status": "success",
+    "data": {
+        "contest1": "The description for contest1",
+        "contest2": "The description for contest2"
+    }
 }
 ```
 </details>
@@ -154,9 +171,11 @@ curl 'http://localhost:5000/api/announcement?id=1,2,9992730&key=00000000-0000-00
 
 ```json
 {
-    "1": "The description for announcement 1",
-    "2": "The description for announcement 2",
-    "status": "success"
+    "status": "success",
+    "data": {
+        "1": "The description for announcement 1",
+        "2": "The description for announcement 2"
+    }
 }
 ```
 </details>
@@ -185,8 +204,10 @@ curl 'http://localhost:5000/api/homepage?key=00000000-0000-0000-0000-00000000000
 
 ```json
 {
-    "data": "Here is a sample homepage",
-    "status": "success"
+    "status": "success",
+    "data": {
+        "data": "Here is a sample homepage"
+    }
 }
 ```
 </details>
