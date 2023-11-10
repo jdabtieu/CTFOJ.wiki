@@ -81,6 +81,47 @@ curl 'http://localhost:5000/api/problem?id=helloworld&key=00000000-0000-0000-000
 | 404         | The problem doesn't exist                                                                |
 | 200         | The request has succeeded                                                                |
 
+## `GET` /api/instancer/query
+![Login required](https://img.shields.io/badge/login-required-green)
+### Usage
+TODO
+
+#### URL Parameters
+TODO
+
+### Sample Request
+TODO
+
+### Responses
+TODO
+
+## `GET` /api/instancer/create
+![Login required](https://img.shields.io/badge/login-required-green)
+### Usage
+TODO
+
+#### URL Parameters
+TODO
+
+### Sample Request
+TODO
+
+### Responses
+TODO
+
+## `GET` /api/instancer/destroy
+![Login required](https://img.shields.io/badge/login-required-green)
+### Usage
+TODO
+
+#### URL Parameters
+TODO
+
+### Sample Request
+TODO
+
+### Responses
+TODO
 
 ## `GET` /api/contest/problem
 ![Login required](https://img.shields.io/badge/login-required-green)
@@ -118,6 +159,19 @@ curl 'http://localhost:5000/api/contest/problem?cid=contest_id&pid=problem_id&ke
 | 403         | You are unauthorized; the contest has not started yet and you are not admin              |
 | 404         | The problem or contest doesn't exist                                                     |
 | 200         | The request has succeeded                                                                |
+
+## `GET` /api/contest/scoreboard
+### Usage
+TODO
+
+#### URL Parameters
+TODO
+
+### Sample Request
+TODO
+
+### Responses
+TODO
 
 ## `GET` /api/contests
 ![Login required](https://img.shields.io/badge/login-required-green)
