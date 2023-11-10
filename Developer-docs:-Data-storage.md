@@ -28,10 +28,5 @@ Submissions to the problem will be stored in the submissions table, with problem
 # User Data
 \#\# TODO
 
-# SQL Structure
-\#\# TODO
-
-![SQL Structure](https://cdn.discordapp.com/attachments/359503958601105418/875081547743641690/unknown.png)
-
 # File Structure
-\#\# TODO
+All of these data files will be stored in a designated data folder, while CTFOJ code resides in the src folder. Required data files are symlinked from the data folder to the working directory (src folder).
