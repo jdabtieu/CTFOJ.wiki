@@ -174,7 +174,6 @@ TODO
 TODO
 
 ## `GET` /api/contests
-![Login required](https://img.shields.io/badge/login-required-green)
 ### Usage
 This endpoint is used to get the description of the contests with the specified contest ids. If a contest requested doesn't exist, it will not exist in the response.
 
@@ -204,7 +203,6 @@ curl 'http://localhost:5000/api/contests?id=contest1,contest2,nonexistent&key=00
 | Status Code | Meaning                                                                                  |
 |-------------|------------------------------------------------------------------------------------------|
 | 400         | Your request is malformed, likely because you did not include any contest id             |
-| 401         | You are unauthorized; make sure your API key is valid and included in your request       |
 | 200         | The request has succeeded                                                                |
 
 ## `GET` /api/announcements
